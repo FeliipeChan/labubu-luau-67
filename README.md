@@ -17,3 +17,6 @@ Teste do Labubu mexendo no GitHub do Felipe: um scriptzinho simples em
 2. Em `ServerScriptService`, insira um **Script**.
 3. Cole o conteúdo de `main.server.luau` nele.
 4. Aperte **Play** e encoste no bloco girando.
+
+
+# ESTE CÓDIGO FOI FEITO COM I.A., e a I.A. não especificou até onde procurei, então estou avisando. Era um teste pra ver ela
